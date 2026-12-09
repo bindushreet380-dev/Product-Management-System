@@ -69,3 +69,13 @@ Base URL: `http://localhost:8080/api/v1/products`
 - Bootstrap is loaded from its public CDN, so the browser needs an internet connection for Bootstrap styling.
 - The low-stock threshold in the demo UI is quantity below 5.
 - If MySQL uses a different port, update the JDBC URL in `application.properties`.
+
+![Screenshot 1](https://raw.githubusercontent.com/bindushreet380-dev/Product-Management-System/main/Screenshot%202026-12-09%20095039.png)
+
+![Screenshot 2](https://raw.githubusercontent.com/bindushreet380-dev/Product-Management-System/main/Screenshot%202026-12-09%20095103.png)
+
+![Screenshot 3](https://raw.githubusercontent.com/bindushreet380-dev/Product-Management-System/main/Screenshot%202026-12-09%20095039%20-%20Copy.png)
+
+![Screenshot 4](https://raw.githubusercontent.com/bindushreet380-dev/Product-Management-System/main/Screenshot%202026-12-09%20095119.png)
+
+![Screenshot 5](https://raw.githubusercontent.com/bindushreet380-dev/Product-Management-System/main/Screenshot%202026-12-09%20095308%20-%20Copy%20-%20Copy.png)
